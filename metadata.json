@@ -1,0 +1,6 @@
+{
+  "name": "Mis Suscripciones",
+  "description": "Gestor local de suscripciones y gastos recurrentes con alertas de cobro, ahorro por cancelación y activación Premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
